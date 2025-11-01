@@ -1,0 +1,23 @@
+{
+  "name": "our-voice-our-rights",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-backend": "npm --prefix backend install",
+    "install-frontend": "npm --prefix frontend install",
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend start\"",
+    "seed": "npm --prefix backend run seed",
+    "update": "npm --prefix backend run cron:update"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "fast-glob": "^3.3.3",
+    "strip-comments": "^2.0.1"
+  }
+}
